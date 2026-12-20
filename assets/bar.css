@@ -1,0 +1,24 @@
+/* Global navigation bar. Self contained so every page, including the interactive ones, can load it. */
+.bar{font-family:"Source Sans 3",Calibri,"Segoe UI",sans-serif;font-size:15.5px;line-height:1.4;background:#12383B;color:#fff;position:relative;z-index:1000}
+.bar *{box-sizing:border-box}
+.bar-in{max-width:1096px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap}
+.bar a{color:#fff;text-decoration:none}
+.bar a:hover{text-decoration:underline;text-underline-offset:4px}
+.bar a:focus-visible,.bar button:focus-visible{outline:3px solid #E5B04A;outline-offset:3px;border-radius:2px}
+.bar-home{font-weight:700;white-space:nowrap}
+.bar-home span{font-weight:400;opacity:.85}
+.bar ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap}
+.bar [aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.bar-menu{display:none;appearance:none;font:inherit;font-weight:600;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.55);border-radius:4px;padding:5px 12px;cursor:pointer}
+.bar-menu::after{content:"";display:inline-block;margin-left:8px;border:5px solid transparent;border-top-color:#fff;border-bottom:0;vertical-align:middle}
+.bar-menu[aria-expanded="true"]::after{transform:rotate(180deg)}
+.skip{position:absolute;left:-999px;font-family:"Source Sans 3",Calibri,"Segoe UI",sans-serif}
+.skip:focus{left:16px;top:8px;background:#fff;color:#12383B;padding:8px 12px;z-index:2000;outline:3px solid #E5B04A}
+@media(max-width:900px){
+  .bar-in{padding:10px 18px}
+  .js .bar-menu{display:inline-block}
+  .js .bar ul{display:none;width:100%}
+  .js .bar ul.open{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:6px 0 4px}
+  .bar ul{width:100%}
+  .bar li a{display:block;padding:8px 0}
+}

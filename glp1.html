@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diabetes medicines and dementia | James Green</title>
+<meta name="description" content="Which patients, if any, have fewer dementia diagnoses after starting a GLP-1 medicine than after an older diabetes drug: observational research and proposed causal machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/bar.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/nav.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<header class="bar"><nav class="bar-in" aria-label="Main"><a class="bar-home" href="index.html">Precision Medication Safety <span>| James Green</span></a><button type="button" class="bar-menu" aria-expanded="false" aria-controls="mainnav">Menu</button><ul id="mainnav"><li><a href="research.html" aria-current="true">Research Programs</a></li><li><a href="ai.html">AI &amp; Biomedical Informatics</a></li><li><a href="clinical.html">Clinical Innovation</a></li><li><a href="publications.html">Publications &amp; Impact</a></li><li><a href="about.html">About</a></li></ul></nav></header>
+<div class="wrap">
+<main id="main" class="page">
+<p class="eyebrow"><a href="research.html">Research Programs</a> / <a href="research.html#cognitive">Cognitive Aging &amp; Dementia</a></p>
+<h1>Diabetes medicines and dementia</h1>
+<p class="status">Observational analyses have been conducted and are not yet published. A causal machine learning analysis is proposed as a distinct next component. No result is shown here.</p>
+<p class="intro">GLP-1 medicines are now widely used for diabetes and weight. Several studies report fewer dementia diagnoses among people who take them. This program asks a narrower question: if there is a difference, which patients does it apply to?</p>
+<div class="block"><h2>The questions</h2><div><ul><li><strong>For whom.</strong> Among people starting a GLP-1 medicine or an older diabetes medicine, which patient characteristics go with a larger or smaller difference in later dementia diagnoses?</li><li><strong>Through what.</strong> Do changes in weight, blood pressure, blood sugar, lipids and kidney function over time help explain any difference?</li></ul></div></div>
+<div class="block" id="branches"><h2>Branches of this program</h2><div><ul><li><strong>Observational research.</strong> People starting a GLP-1 medicine are compared with people starting a DPP-4 inhibitor, in a design that imitates a trial as closely as records allow. These analyses have been conducted. They are not yet published, so no estimate is shown.</li><li><strong>Dementia prevention.</strong> If there is a difference, which patients does it apply to and when would treatment have to begin? The aim is to help decide what a prevention trial should test.</li><li><strong>Causal machine learning.</strong> A proposed analysis of how the difference between treatments varies across patients. Distinct from the observational analyses above, and not yet begun.</li><li><strong>Genetic modification.</strong> Whether inherited risk changes the picture. Conditional on enough people having both sequencing and the outcome. See <a href='genetics.html'>Genes and medication response</a>.</li></ul></div></div>
+<div class="block"><h2>How it is studied</h2><div><p>People starting a GLP-1 medicine are compared with people starting a DPP-4 inhibitor, an older class used for the same purpose. That comparison uses conventional methods and has been carried out. Causal machine learning methods are then proposed to look for patient patterns in which the difference is larger or smaller.</p><p>Machine learning can find patterns that are not real. Each pattern has to hold up in data it was not built on, and across patient groups defined by age, sex, race and income, before it is reported.</p></div></div>
+<div class="block"><h2>Checks on the answer</h2><div><ul><li><strong>Held out data.</strong> Patterns are found in one part of the data and confirmed in another.</li><li><strong>Fairness across groups.</strong> A pattern that appears only where records are richest is treated as a data artifact.</li><li><strong>A second country.</strong> Measured weight and laboratory values from another health system test whether claims based findings travel.</li></ul></div></div>
+<div class="block"><h2>What it cannot show</h2><div><p>Observational data cannot by themselves separate protection from the reasons a doctor chose one medicine over another. Whether a medicine lowers the chance of a first dementia diagnosis and whether it slows disease that has already begun are different questions, and this program addresses only the first. Findings here would help decide what a prevention trial should test. They would not replace one.</p></div></div>
+<div class="block" id="data"><h2>Data, methods and technologies</h2><div><details class="more"><summary>Data in use and active studies</summary><div><p>Medicare fee for service claims, in which the observational analyses have been conducted. The All of Us Research Program, used to assess whether genetic questions are feasible.</p></div></details><details class="more"><summary>Methods and technologies</summary><div><ul><li>Target trial emulation with an active comparator, new user design: people starting a GLP-1 receptor agonist compared with people starting a DPP-4 inhibitor.</li><li>Inverse probability weighting.</li><li>Proposed: causal forests, a form of generalized random forest, to estimate how the treatment difference varies across patients.</li><li>Proposed safeguards: discovery and confirmation in separate parts of the data, attention to death as a competing event, and reporting of absolute risk differences alongside relative ones.</li></ul></div></details><details class="more"><summary>Proposed datasets, collaborations and future analyses</summary><div><p>Trajectories over time of body mass index, blood pressure, lipids, kidney function and glycemic measures, from a second health system that records measured values. Commercial and Medicaid claims for adults under 65. Both depend on data access and collaborations that are not yet in place. The causal machine learning objectives are the subject of a fellowship letter of intent, listed under <a href="publications.html#funding">research funding</a> as under review and not funded.</p></div></details></div></div>
+<div class="block" id="ai"><h2>AI and informatics contribution</h2><div><div class="aiblock"><p>This is the program in which an AI method is itself under study. Causal forests are proposed to estimate how the difference between two treatments varies from one kind of patient to another.</p><p>Two components are kept apart. The observational analyses already conducted used conventional epidemiology and are not AI. The causal machine learning analysis is a distinct future component: it is proposed, no model has been built, and no causal finding is claimed.</p><p><a href="ai.html#causal">Causal machine learning</a></p></div></div></div>
+<div class="next"><a href="dementia.html">Previous: Pain medicines and dementia</a><a href="kidney.html">Next: Kidney aware medication safety</a></div>
+</main>
+<footer>
+  <p>James Green, Rutgers University. Discussion draft, December 2026.</p>
+  <p>This site describes research questions and methods and shows no unpublished results. Patient stories are invented. Nothing here is medical advice. The views are my own and do not represent Rutgers University, any funder or any data provider.</p>
+</footer>
+</div>
+</body>
+</html>

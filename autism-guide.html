@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study design guide: autism, aging and dementia | James Green</title>
+<meta name="description" content="An interactive guide to designing a study of autism and dementia in United States insurance records: coverage pathways, comparison groups and published evidence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/bar.css">
+<link rel="stylesheet" href="assets/guide.css">
+<script src="assets/nav.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<header class="bar"><nav class="bar-in" aria-label="Main"><a class="bar-home" href="index.html">Precision Medication Safety <span>| James Green</span></a><button type="button" class="bar-menu" aria-expanded="false" aria-controls="mainnav">Menu</button><ul id="mainnav"><li><a href="research.html" aria-current="true">Research Programs</a></li><li><a href="ai.html">AI &amp; Biomedical Informatics</a></li><li><a href="clinical.html">Clinical Innovation</a></li><li><a href="publications.html">Publications &amp; Impact</a></li><li><a href="about.html">About</a></li></ul></nav></header>
+<div id="main"><header class="hdr"><p class="crumb"><a href="research.html">Research Programs</a> / <a href="autism.html">Autism, aging and dementia</a></p><h1>Study design guide</h1><p>How a study of autism and dementia in United States insurance records could be designed. These are proposed directions. There are no results here, and this is not a final protocol.</p></header>
+<nav aria-label="Guide sections" class="nav" id="top-nav">
+<button aria-controls="nav-items" aria-expanded="false" class="nav-top nav-menu-btn" id="nav-menu-btn" type="button">Menu <span aria-hidden="true" class="nav-caret">▾</span></button>
+<div class="nav-items" id="nav-items">
+<a class="nav-top" data-nav="overview" href="#overview">Why this study</a>
+<a class="nav-top" data-nav="story" href="#story">Coverage pathways</a>
+<div class="nav-dd" id="nav-dd">
+<button aria-controls="nav-dd-list" aria-expanded="false" class="nav-top" data-nav="design" id="nav-dd-btn" type="button">Analytic design <span aria-hidden="true" class="nav-caret">▾</span></button>
+<div class="nav-dd-list" hidden id="nav-dd-list">
+<a href="#sweden">U.S.–Sweden comparison</a>
+<a href="#population">U.S. population</a>
+<a href="#comparison">Comparators</a>
+<a href="#approach">ADRD methods</a>
+<a href="#decisions">Decisions</a>
+</div>
+</div>
+<a class="nav-top" data-nav="studies" href="#studies">Evidence library</a>
+</div>
+</nav>
+<div class="backbar" hidden id="backbar"><a href="#overview" id="backlink"><span aria-hidden="true">←</span> <span id="backlabel">Back</span></a></div>
+<div class="wrap">
+<section aria-label="Why this study" id="overview">
+<div class="sc-hero">
+<div class="sc-eyebrow">Why this study</div>
+<div class="ov-story"><span class="ov-fict">Fictional example</span><p>Jordan, an autistic adult, notices that familiar errands take more effort and that keeping track of appointments has become harder. At a visit, Jordan describes what has changed. Someone Jordan trusts can help explain how those changes differ from Jordan’s usual routines.</p></div>
+<h2 class="ov-q">When is dementia diagnosed in autistic adults, and how much of that picture can insurance records capture?</h2>
+<p>The study looks at diagnosed dementia across adulthood and how the records available to researchers shape what they can measure.</p>
+<div class="sc-cta-row ov-cta"><a class="sc-cta" href="#story">Follow the coverage pathways <span aria-hidden="true">→</span></a><a class="sc-cta sc-cta--secondary" href="#sweden">See the U.S.–Sweden comparison <span aria-hidden="true">→</span></a></div>
+<div class="ov-more"><div class="ov-more-k">More stories, each beside the part of the study it explains</div><div class="ov-more-links">
+<a href="#story-sam"><strong>Sam</strong><span>When a supporter notices the change first</span></a>
+<a href="#story-alex"><strong>Alex</strong><span>Diagnosed in midlife, insured through work</span></a>
+<a href="#story-elsa"><strong>Elsa</strong><span>One continuous record in Sweden</span></a>
+</div></div>
+</div>
+</section>
+<section aria-label="Guided US study design story" id="story">
+<div class="sc-story-head"><div class="sc-eyebrow">Coverage pathways · Guided explainer</div><h2>Build the swim-lane logic one step at a time</h2><p>This opening walkthrough focuses on a single visual idea: why different coverage pathways create different observation windows. The right-hand illustration stays fixed in one place and becomes more complete as you scroll.</p><div class="sc-cta-row"><a class="sc-cta sc-cta--secondary sc-cta--small" href="#timeline">Open the interactive swim lanes ↗</a></div></div>
+<div class="sc-story-layout">
+<div class="sc-story-steps"><article class="sc-step is-active" data-scene="question" data-step="0" id="scene-question" tabindex="-1"><span class="sc-step-label">01 / The question</span><h3>How does diagnosed dementia risk differ between autistic and non-autistic adults?</h3><p>Before choosing a dataset, comparator or outcome algorithm, we need to understand <strong>when people are visible in claims</strong> and how that visibility overlaps with later-life ADRD risk.<sup><a class="cref" href="#ref-10">[10]</a><a class="cref" href="#ref-11">[11]</a></sup></p><p class="sc-step-question">Start with the risk window, then ask which data sources actually observe it.</p><a class="sc-mini-link" href="#population">Jump to the proposed US population strategy ↗</a></article><article class="sc-step" data-scene="sources" data-step="1" id="scene-sources" tabindex="-1"><span class="sc-step-label">02 / The problem</span><h3>No single claims source follows every autistic adult the same way.</h3><p>Medicare FFS, Medicaid and commercial claims each capture different populations and different spans of adulthood.<sup><a class="cref" href="#ref-12">[12]</a><a class="cref" href="#ref-14">[14]</a><a class="cref" href="#ref-15">[15]</a></sup> A person can be fully visible in one source, partially visible in another, and entirely absent from a third.</p><p class="sc-step-question">The observability problem comes before the cohort-design problem.</p><a class="sc-mini-link" href="#timeline">Open the full tool ↗</a></article><article class="sc-step" data-scene="lane1" data-step="2" id="scene-lane1" tabindex="-1"><span class="sc-step-label">03 / Pathway A</span><h3>Pathway A: disability-related Medicare entry can create strong late-life observation.</h3><p>An autistic adult may begin in Medicaid-supported services and later enter Medicare before age 65 through disability.<sup><a class="cref" href="#ref-12">[12]</a></sup> That can create meaningful claims visibility during the period when dementia outcomes become more relevant.</p><p class="sc-step-question">This is an illustrative pathway, not a statement about typical ages or guaranteed entitlement.</p><a class="sc-mini-link" href="#timeline">Compare with the full five-lane chart ↗</a></article><article class="sc-step" data-scene="lane2" data-step="3" id="scene-lane2" tabindex="-1"><span class="sc-step-label">04 / Pathway B</span><h3>Pathway B: commercial coverage can observe earlier adulthood but miss later risk years.</h3><p>A different adult may be visible mainly through employer-sponsored insurance, then lose that observation before or around the time dementia risk starts to rise.<sup><a class="cref" href="#ref-14">[14]</a></sup> Medicare may only capture a later slice of that history.</p><p class="sc-step-question">A long commercial history does not automatically translate into late-life ADRD follow-up.</p><a class="sc-mini-link" href="#population">See how this motivates MarketScan's role ↗</a></article><article class="sc-step" data-scene="lane3" data-step="4" id="scene-lane3" tabindex="-1"><span class="sc-step-label">05 / Pathway C</span><h3>Pathway C: Medicaid contributes a different but important window into care.</h3><p>For some autistic adults, Medicaid offers a distinct view of care, support needs and eligibility contexts.<sup><a class="cref" href="#ref-13">[13]</a></sup> But that view depends on state rules, managed-care arrangements and encounter completeness.<sup><a class="cref" href="#ref-15">[15]</a></sup></p><p class="sc-step-question">Medicaid may add representation, but it does not behave like a national linked life-course cohort.</p><a class="sc-mini-link" href="#population">See the proposed role of Medicaid ↗</a></article><article class="sc-step" data-scene="full" data-step="5" id="scene-full" tabindex="-1"><span class="sc-step-label">06 / The full idea</span><h3>The full swim-lane tool makes the observability problem tangible.</h3><p>Once the pathways are shown side by side, the analytic implications become easier to understand. The swim-lane tool is not the analysis itself; it is a teaching device for thinking about <strong>who becomes observable, when, and in which source</strong>.</p><p class="sc-step-question">Now that the logic is clear, we can move from the visual story to the analytic decisions it informs.</p><a class="sc-mini-link" href="#timeline">Open the full interactive swim-lane explorer ↗</a></article></div>
+<aside aria-label="Illustrative research design graphics, updated as the story progresses" class="sc-story-visual">
+<div class="sc-visual-top"><div><div class="sc-visual-kicker">Progressive visual</div><div class="sc-visual-title" id="sc-visual-title">Age and dementia outcomes</div></div><span class="sc-counter" id="sc-counter">01 / 06</span></div>
+<div aria-label="Story illustration" class="sc-visual-stage" id="sc-visual-stage"></div>
+<p class="sc-visual-note" id="sc-visual-note">Illustrative schematic, not an observed enrollment distribution.</p>
+<p class="fig-src">Sources: dementia risk by age<sup><a class="cref" href="#ref-10">[10]</a><a class="cref" href="#ref-11">[11]</a></sup>; coverage rules and data sources<sup><a class="cref" href="#ref-12">[12]</a><a class="cref" href="#ref-14">[14]</a><a class="cref" href="#ref-15">[15]</a></sup>. The pathways themselves are illustrations.</p>
+<div class="sc-step-nav"><button aria-label="Previous narrative step" disabled="" id="sc-prev" type="button">← Previous</button><button aria-label="Next narrative step" id="sc-next" type="button">Next →</button></div>
+<div class="sc-tools"><a href="#timeline">Full swim-lane explorer ↗</a><a href="#population">Dataset strategy ↗</a><a href="#comparison">Comparator scorecard ↗</a></div>
+</aside>
+</div>
+</section>
+<section class="sc-section" id="story-implications" aria-label="Analytic implications of the swim-lane walkthrough"><div class="sc-eyebrow">What the swim lanes help us decide</div><h2>From visual story to analytic choices</h2><p>After the full swim-lane idea is introduced, the rest of the website can return to simpler, stable layouts. These sections explain what the visualization is meant to inform.</p><div class="sc-grid3"><div class="sc-role"><div class="sc-role-k">Cohort construction</div><h3>Claims are not the same as disease onset.</h3><p>ASD ascertainment, analytic time zero, baseline observation and incident ADRD definition are separate design decisions. Enrollment gaps hide observation, not necessarily disease.</p><a class="sc-jump" href="#approach">Open cohort-design notes ↗</a></div><div class="sc-role"><div class="sc-role-k">Comparison population</div><h3>The best comparator depends on the estimand.</h3><p>Age-aligned, disability-entitled and dual-enrolled comparators answer related but non-identical questions. The choice should follow the target population and selection logic.</p><a class="sc-jump" href="#comparison">Open comparator scorecard ↗</a></div><div class="sc-role"><div class="sc-role-k">US data strategy</div><h3>Different datasets may play complementary roles.</h3><p>Medicare FFS, MarketScan and selected Medicaid data could support distinct but coordinated analyses rather than one linked life-course cohort.</p><a class="sc-jump" href="#population">Open US population strategy ↗</a></div></div><div class="sc-grid3"><div class="sc-role"><div class="sc-role-k">ADRD ascertainment</div><h3>Bynum and DREAM are related, but not identical.</h3><p>Both rely on diagnosis claims rather than Part D dementia medications.<sup><a class="cref" href="#ref-3">[3]</a><a class="cref" href="#ref-4">[4]</a><a class="cref" href="#ref-5">[5]</a></sup> Code lists, settings, spacing and washout still have to be specified.</p><a class="sc-jump" href="#approach">Review ascertainment methods ↗</a></div><div class="sc-role"><div class="sc-role-k">Evidence base</div><h3>Different papers answer different questions.</h3><p>Vivanti, Nikahd, McCarthy, Grodstein and DREAM each support a different part of the analytic framework.<sup><a class="cref" href="#ref-2">[2]</a><a class="cref" href="#ref-3">[3]</a><a class="cref" href="#ref-4">[4]</a><a class="cref" href="#ref-5">[5]</a><a class="cref" href="#ref-6">[6]</a><a class="cref" href="#ref-9">[9]</a></sup> They should not be treated as interchangeable effect estimates.</p><a class="sc-jump" href="#studies">Browse the evidence library ↗</a></div><div class="sc-role"><div class="sc-role-k">Decision ledger</div><h3>Several choices remain open.</h3><p>Proposed directions are kept apart from design choices that still depend on feasibility work and counts.</p><a class="sc-jump" href="#decisions">Open the decision checklist ↗</a></div></div></section>
+<section id="timeline"><div class="sc-eyebrow">Complete interactive reference</div>
+<h2>ASD Patient Coverage by Data Source and Age</h2>
+<p class="lead">Illustrative, deliberately simplified coverage pathways. The shaded later-adulthood region represents a rising risk context, not a biological cutoff at age 50. Click a row for its original detailed interpretation.</p>
+<div class="ov-story story-in" id="story-sam"><span class="ov-fict">Fictional example</span><p>Sam, an autistic adult with an intellectual disability, has lived in the same supported home for years. A staff member who knows Sam well notices that Sam has stopped setting the table, a job Sam always chose. The staff member raises it at Sam’s next visit, and Sam is part of that conversation.</p><p class="story-why"><strong>Why this matters for the study.</strong> Sam’s care is recorded mainly through Medicaid and Medicare together<sup><a class="cref" href="#ref-12">[12]</a><a class="cref" href="#ref-13">[13]</a></sup>, the “ASD + intellectual disability” pathway in the chart below. The study asks whether dementia is diagnosed at different ages when autism occurs with intellectual disability, and what it means when someone else is the first to report a change.</p><a class="sc-jump" href="#population">See how Medicaid fits the U.S. plan ↗</a></div>
+<div class="sc-legacy-note"><strong>Interpretation:</strong> The pathways and transition ages are teaching examples, not observed group averages or guaranteed insurance entitlement. Medicare includes disability beneficiaries under 65; FFS coverage is not equivalent to all Medicare enrollment.<sup><a class="cref" href="#ref-8">[8]</a><a class="cref" href="#ref-12">[12]</a></sup> Check detailed assumptions before applying these pathways to a cohort.</div><div class="gbox">
+<div class="gscroll">
+<svg aria-label="ASD patient coverage timeline by data source and age" id="gantt" viewbox="0 0 860 312"></svg>
+</div>
+</div>
+<div class="legend">
+<span class="li"><span class="ls" style="background:var(--c-med)"></span>Medicaid (SSI / HCBS)</span>
+<span class="li"><span class="ls" style="background:var(--c-dual)"></span>Dual enrolled (FFS + Medicaid)</span>
+<span class="li"><span class="ls" style="background:var(--c-ffs)"></span>Medicare FFS only</span>
+<span class="li"><span class="ls" style="background:var(--c-com)"></span>Commercial / MarketScan</span>
+<span class="li"><span class="ls" style="background:var(--c-gap);opacity:.65"></span>Coverage gap</span>
+<span class="li"><span class="ls" style="background:var(--c-nor)"></span>Population registry</span>
+</div>
+<p class="fig-src">Sources for the coverage rules behind these pathways: disability entitlement and Medicaid through SSI<sup><a class="cref" href="#ref-12">[12]</a></sup>, Medicaid use among autistic people<sup><a class="cref" href="#ref-13">[13]</a></sup>, and home and community-based services eligibility<sup><a class="cref" href="#ref-16">[16]</a></sup>. Ages and transitions are illustrative, not observed.</p>
+<div class="gpanel hint" id="gpanel">Click a row to see details about that patient archetype and its implications for the analysis</div>
+</section>
+<section aria-label="Proposed U.S. analysis and comparison with Sweden" class="sc-section" id="sweden"><div class="sc-eyebrow">Proposed design</div><h2>Proposed U.S. analysis and comparison with Sweden</h2><p>A short view of how the proposed U.S. analysis would line up with the Swedish register study. These are proposals, not a final protocol.</p><div class="ov-story story-in" id="story-elsa"><span class="ov-fict">Fictional example</span><p>Elsa was born in Sweden in 1975. Elsa’s autism diagnosis, clinic visits, and prescriptions are recorded in national registers that follow every resident, whatever their job. If Elsa notices changes in memory at 58, the same registers would hold that record too.</p><p class="story-why"><strong>Why this matters for the study.</strong> The Swedish study can follow one person across adulthood in a single set of records<sup><a class="cref" href="#ref-7">[7]</a></sup>. The U.S. analysis sees the same kind of life in pieces, and the comparison has to account for that difference.</p><a class="sc-jump" href="#story">See the U.S. coverage pathways ↗</a></div>
+<div class="sc-grid3">
+<div class="sc-role sc-role--market"><div class="sc-role-k">Population</div><h3>Adults ages 30 to 64 first</h3><p>The proposed direct comparison with Sweden starts with adults ages 30 to 64. MarketScan and Medicaid offer complementary views of this age group.<sup><a class="cref" href="#ref-14">[14]</a></sup> Medicaid may help capture autistic adults who are underrepresented in employer-sponsored coverage.<sup><a class="cref" href="#ref-13">[13]</a></sup> Medicare fee-for-service at ages 65 to 70 is a possible follow-up analysis.</p><a class="sc-jump" href="#population">Open US population ↗</a></div>
+<div class="sc-role sc-role--med"><div class="sc-role-k">Cohort entry</div><h3>Matched cohort with a shared start date</h3><p>In the proposed matched cohort, follow-up begins on the later of the first recorded ASD diagnosis and completion of the minimum continuous enrollment period. For example, if an ASD claim appears during the enrollment lookback, follow-up starts when the enrollment requirement is met. An eligible comparison participant without an ASD claim at that point starts on the same date and is matched on age, sex, and prior enrollment history. The first recorded claim marks when ASD becomes visible in the data.</p><a class="sc-jump" href="#comparison">Open Comparators ↗</a></div>
+<div class="sc-role sc-role--medicaid"><div class="sc-role-k">Dementia outcome</div><h3>Two definitions, shown side by side</h3><p>Show results using a diagnosis-only definition and a composite of diagnosis or dementia drug dispensing where pharmacy claims are available. The U.S. claims comparison can align on the diagnosis and dispensing components where observable.</p><a class="sc-jump" href="#approach">Open ADRD methods ↗</a></div>
+</div><div class="sw-fig"><div class="sc-role-k">How the proposed matched cohort would work</div><div class="sw-fig-scroll"><svg aria-label="Illustration of when follow-up begins in the proposed matched cohort" class="sw-svg" role="img" viewBox="0 0 860 214" xmlns="http://www.w3.org/2000/svg">
+<text x="210" y="16" font-size="10.5" font-weight="700" fill="var(--fg3)">TIME IN THE CLAIMS DATA →</text>
+<g font-size="11.5" font-weight="650" fill="var(--fg)" text-anchor="end">
+<text x="196" y="50">ASD claim after the</text><text x="196" y="64">enrollment period</text>
+<text x="196" y="102">ASD claim during the</text><text x="196" y="116">enrollment period</text>
+<text x="196" y="154">Matched comparison,</text><text x="196" y="168">no ASD claim</text></g>
+<line x1="210" x2="840" y1="55" y2="55" stroke="var(--border)" stroke-width="2"/>
+<line x1="210" x2="840" y1="107" y2="107" stroke="var(--border)" stroke-width="2"/>
+<line x1="210" x2="840" y1="159" y2="159" stroke="var(--border)" stroke-width="2"/>
+<rect x="240" y="44" width="190" height="22" rx="4" fill="var(--c-gap)" opacity=".55"/>
+<rect x="540" y="44" width="290" height="22" rx="4" fill="var(--c-ffs)"/>
+<path d="M540 34 l9 9 -9 9 -9 -9z" fill="var(--c-com)"/>
+<rect x="310" y="96" width="190" height="22" rx="4" fill="var(--c-gap)" opacity=".55"/>
+<rect x="500" y="96" width="330" height="22" rx="4" fill="var(--c-ffs)"/>
+<path d="M395 86 l9 9 -9 9 -9 -9z" fill="var(--c-com)"/>
+<rect x="290" y="148" width="210" height="22" rx="4" fill="var(--c-gap)" opacity=".55"/>
+<rect x="500" y="148" width="330" height="22" rx="4" fill="var(--c-ffs)"/>
+<line x1="500" x2="500" y1="82" y2="176" stroke="var(--fg2)" stroke-dasharray="4 3" stroke-width="1.5"/>
+<g font-size="11" fill="var(--fg2)">
+<rect x="210" y="194" width="22" height="11" rx="2" fill="var(--c-gap)" opacity=".55"/><text x="238" y="204">Minimum continuous enrollment</text>
+<path d="M440 192 l7 7 -7 7 -7 -7z" fill="var(--c-com)"/><text x="453" y="204">First recorded ASD claim</text>
+<rect x="620" y="194" width="22" height="11" rx="2" fill="var(--c-ffs)"/><text x="648" y="204">Follow-up</text></g>
+</svg></div><p class="sc-visual-caption">Illustrative timelines, not observed enrollment. Follow-up starts at the ASD claim when it comes after the enrollment period (top row), or when the enrollment requirement is met if the claim came earlier (middle row). The matched comparison participant starts on the same date (bottom row).</p></div><div class="sc-cta-row"><a class="sc-cta sc-cta--small" href="#population">US population →</a><a class="sc-cta sc-cta--secondary sc-cta--small" href="#comparison">Comparators →</a><a class="sc-cta sc-cta--secondary sc-cta--small" href="#approach">ADRD methods →</a></div></section>
+<section aria-label="Proposed US population strategy" class="sc-section" id="population"><div class="sc-eyebrow">Proposed design · Not a final protocol</div><h2>US Population Strategy: three complementary analytic windows</h2><p>The proposed US arm uses distinct administrative sources for different scientific contributions. These would be separate analyses; there is no assumed person-level linkage or continuous follow-up as beneficiaries move between payers. Each source requires empirical feasibility checks.</p><div class="ov-story story-in" id="story-alex"><span class="ov-fict">Fictional example</span><p>Alex has worked for the same employer for twenty years and was diagnosed as autistic at 47. Alex’s health records from before that year say nothing about autism. At 65, Alex will move from the employer’s insurance to Medicare, and a new set of records will begin.</p><p class="story-why"><strong>Why this matters for the study.</strong> Claims show autism only from the first recorded diagnosis, and a change of insurer splits one life across separate data sources<sup><a class="cref" href="#ref-14">[14]</a></sup>. That is why the U.S. plan uses three analytic windows, and why the proposed cohort starts from what the records can show.</p><a class="sc-jump" href="#sweden">See how cohort entry would work ↗</a></div>
+<div class="sc-grid3">
+<div class="sc-role sc-role--med"><div class="sc-role-k">Possible primary older-adult analysis</div><h3>Medicare FFS</h3><p>Well-established claims approaches to ADRD ascertainment, with substantial older-adult event burden.<sup><a class="cref" href="#ref-3">[3]</a><a class="cref" href="#ref-4">[4]</a></sup> Can also include beneficiaries originally entitled through disability before age 65.<sup><a class="cref" href="#ref-12">[12]</a></sup></p><strong>Feasibility question</strong><p>Can we create comparable autistic and non-autistic groups with sufficient observable history and validated outcome definitions?</p></div>
+<div class="sc-role sc-role--market"><div class="sc-role-k">Earlier-adulthood extension</div><h3>MarketScan</h3><p>Commercially insured adults, including many under 65, can contribute earlier observation windows.<sup><a class="cref" href="#ref-14">[14]</a></sup> Enrollment may be interrupted and dementia events may be rare.</p><strong>Feasibility question</strong><p>How many ASD adults have eligible follow-up and incident ADRD events, including by age and treatment status?</p></div>
+<div class="sc-role sc-role--medicaid"><div class="sc-role-k">Complementary population</div><h3>Selected Medicaid states</h3><p>Could improve representation of adults with intellectual disability or greater support needs.<sup><a class="cref" href="#ref-13">[13]</a></sup> Coverage and coding quality vary across states and programs.<sup><a class="cref" href="#ref-15">[15]</a></sup></p><strong>Feasibility question</strong><p>Which states and years offer adequate ASD/ID ascertainment, eligibility information, and observable dementia outcomes?</p></div>
+</div><div class="sc-note">These are distinct target populations. Comparing their results requires attention to entitlement, age, Medicaid/Medicare Advantage coverage, treatment availability, coding completeness and selection bias; numerical estimates are not automatically transportable.</div><div class="sc-cta-row"><a class="sc-cta sc-cta--small" href="#comparison">Evaluate comparators →</a><a class="sc-cta sc-cta--secondary sc-cta--small" href="#decisions">See unresolved decisions →</a></div></section>
+<section id="comparison"><div class="sc-eyebrow">Complete interactive reference</div>
+<h2>Comparison Group Options</h2>
+<p class="lead">Five candidate comparator populations scored using provisional, qualitative heuristics. The most appropriate comparator depends on the target estimand; scorecard ratings are not a validated ranking or a finalized protocol decision.</p>
+<div class="notes" style="margin-bottom:18px">
+<div class="note">
+<h3>Socioeconomic Status Matching</h3>
+<p>SES is a major confounder in ADRD research: lower-SES individuals have higher comorbidity burden, worse care access, and different medication use patterns.<sup><a class="cref" href="#ref-22">[22]</a></sup> Because ASD diagnosis and coverage pathways also differ substantially by SES (a late-diagnosed adult on commercial insurance until 65 looks very different from a Medicaid-enrolled adult since childhood), whichever comparison group is selected will require SES adjustment or matching. In Medicare and Medicaid claims data, SES is typically proxied by dual-enrollment status, area deprivation index (ADI) tied to zip code or census tract<sup><a class="cref" href="#ref-21">[21]</a></sup>, or low-income subsidy (LIS) receipt under Part D. SES matchability is scored explicitly as one of the five dimensions on the comparison cards below. The score reflects how readily available SES proxies (dual-enrollment status, ADI, LIS receipt) can be used to match or adjust for SES differences between the ASD cohort and each candidate comparison group.</p>
+</div>
+</div>
+<div class="cards" id="cards-grid"></div>
+</section>
+<section id="approach"><div class="sc-eyebrow">Technical reference</div>
+<div class="sc-legacy-note">Two decisions should be specified separately: <strong>claims algorithm</strong> for identifying ADRD and <strong>study-specific baseline observation or washout</strong> for defining incident events. Neither algorithm guarantees the same diagnostic performance in autistic adults or people with intellectual disability.</div><h2>Cohort design notes</h2>
+<p class="lead">Design considerations, with supporting evidence from the literature.</p>
+<div class="notes">
+<div class="note">
+<h3>Enrollment gaps</h3>
+<p>Autistic adults can move between Medicaid and Medicare as their waiver and disability status changes. A strict continuous enrollment requirement could exclude many of them. One option is an open cohort in which time is counted only in enrolled months, so that a gap pauses follow-up and does not end it.</p>
+</div>
+<div class="note">
+<h3>Open cohort with dynamic entry</h3>
+<p>One approach, following Burke 2014 and Vivanti 2025, treats a second qualifying autism diagnosis claim as the point of entry.<sup><a class="cref" href="#ref-1">[1]</a><a class="cref" href="#ref-2">[2]</a></sup> The minimum separation between the two claims, the calendar years in which entry is allowed, and how claims are paired across the change from ICD-9 to ICD-10 coding each need a stated rule.</p>
+</div>
+<div class="note">
+<h3>Dual enrollment and SES</h3>
+<p>Dual-enrolled ASD adults are not necessarily low-income. Home and Community-Based Services (HCBS) waivers carry higher or no income limits, so Medicaid eligibility via an HCBS developmental disability waiver does not imply poverty.<sup><a class="cref" href="#ref-16">[16]</a></sup> The DUAL_ELGBL_MONS flag in MBSF<sup><a class="cref" href="#ref-18">[18]</a></sup> identifies this population but does not bring Medicaid claims into the FFS environment.</p>
+</div>
+<div class="note">
+<h3>Dementia ascertainment</h3>
+<p>Two validated claims-based approaches are available and closely related. Vivanti et al. 2025<sup><a class="cref" href="#ref-2">[2]</a></sup> used the Bynum-standard algorithm, described and validated by McCarthy et al. (2022) and Grodstein et al. (2022)<sup><a class="cref" href="#ref-3">[3]</a><a class="cref" href="#ref-4">[4]</a></sup>: qualifying dementia diagnosis codes in Medicare FFS Parts A/B claims only — either ≥1 inpatient/SNF/home health/hospice claim, or ≥2 carrier or outpatient claims at least 7 days apart. <strong>Part D medication claims are not included.</strong> The DREAM study (Desai et al. 2025)<sup><a class="cref" href="#ref-5">[5]</a></sup> uses diagnosis codes in 1 inpatient or 2 outpatient claims with no Part D component — structurally similar to Bynum; exact qualifying code lists and observation windows would need to be reconciled before one standard is chosen.</p>
+</div>
+</div>
+</section>
+<section aria-label="Research design decision checklist" class="sc-section" id="decisions"><div class="sc-eyebrow">Open design questions</div><h2>What is proposed, what needs data, and what remains open?</h2><p>These items separate currently discussed directions from validated evidence and final protocol decisions. Nothing below is a final decision.</p><div class="sc-decisions">
+<div class="sc-decision"><h3>Proposed directions</h3><ul><li>Explore Medicare FFS as the primary older-adult US analysis.</li><li>Evaluate age-aligned, disability-entitled and dual-eligible comparisons in relation to the target estimand.</li><li>Explore MarketScan and selected Medicaid states as complementary cohorts.</li></ul></div>
+<div class="sc-decision"><h3>Needs empirical assessment</h3><ul><li>ASD cohort and incident ADRD event counts by age, coverage and data source.</li><li>Attrition under alternative lookback, FFS eligibility and washout rules.</li><li>Share of the eligible Medicare ASD cohort entering through disability entitlement, and the available comparator pool.</li><li>Medicaid state/year availability, coding completeness and ID classification.</li></ul></div>
+<div class="sc-decision"><h3>Open methodological decisions</h3><ul><li>ASD diagnosis algorithm and ICD-9/ICD-10 cross-era handling.</li><li>Time zero, prevalence exclusion, gaps and mortality competing risks.</li><li>Bynum versus DREAM coding, care settings, spacing and sensitivity analyses.</li></ul></div>
+</div><div class="sc-cta-row"><a class="sc-cta sc-cta--small" href="#approach">Study-design notes →</a><a class="sc-cta sc-cta--secondary sc-cta--small" href="#studies">Review source studies →</a></div></section>
+<section id="studies"><div class="sc-eyebrow">Complete interactive reference</div>
+<h2>Evidence Library</h2>
+<p class="lead">Published evidence underlying this study’s scientific rationale, design choices, and methodological precedents. Click any tile to expand study details.</p>
+<p class="st-refs"><a class="sc-jump" href="#refs">Go to References ↓</a></p>
+<div class="studies-legend" id="studies-legend"></div>
+<div class="studies-grid" id="studies-grid"></div>
+</section>
+<section id="refs"><div class="sc-eyebrow">Technical reference</div>
+<h2>Key References</h2>
+<p class="lead">Citations backing the analytical choices in this document, organized by topic. Numbered references are linked from inline <sup><a class="cref" href="#ref-1">[N]</a></sup> superscripts throughout the page. Journal articles can be verified in PubMed by PMID or DOI. Program and data documentation is linked in full.</p>
+<div class="ref-cats">
+<div class="ref-cat">
+<div class="ref-cat-hd">ASD Ascertainment</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-1">
+<div class="ref-cit">
+<span class="ref-num">1</span><strong>Burke JP, Jain A, Yang W, Kelly JP, Kaiser M, Becker L, Lawer L, Newschaffer CJ.</strong>
+              Does a claims diagnosis of autism mean a true case?
+              <em>Autism.</em> 2014;18(3):321–330.
+              doi:10.1177/1362361312467709
+            </div>
+<div class="ref-note">Establishes the PPV standard for 2+ ASD diagnosis code claims on separate dates (PPV 87.4% in a pediatric Medicaid validation sample). Supports the two-claim ascertainment approach; a 30-day minimum separation between claims is a proposed operational requirement; the interval itself is not taken from this paper.</div>
+</div>
+<div class="ref-entry" id="ref-2">
+<div class="ref-cit">
+<span class="ref-num">2</span><strong>Vivanti G, Lee W, Ventimiglia J, Tao S, Lyall K, Shea LL.</strong>
+              Prevalence of Dementia Among US Adults With Autism Spectrum Disorder.
+              <em>JAMA Netw Open.</em> 2025;8(1):e2453691. PMID: 39745705.
+              doi:10.1001/jamanetworkopen.2024.53691
+            </div>
+<div class="ref-note">Analyzed 114,582 autistic adults aged 30+ using linked Medicare–Medicaid data (2014–2016). Three-year dementia prevalence: 8.03% (ASD without ID) and 8.88% (ASD with ID). Used the Bynum-standard dementia ascertainment algorithm. <strong>Did not include a non-ASD comparison group</strong> — cannot independently estimate ASD vs. non-ASD dementia risk. Provides large-scale ASD ascertainment and outcome precedent for Medicare–Medicaid dual-enrolled populations.</div>
+</div>
+</div>
+</div>
+<div class="ref-cat">
+<div class="ref-cat-hd">Dementia Ascertainment</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-3">
+<div class="ref-cit">
+<span class="ref-num">3</span><strong>Grodstein F, Chang C-H, Capuano AW, Power MC, Marquez DX, Barnes LL, Bennett DA, James BD, Bynum JPW.</strong>
+              Identification of Dementia in Recent Medicare Claims Data, Compared With Rigorous Clinical Assessments.
+              <em>J Gerontol A Biol Sci Med Sci.</em> 2022;77(6):1272–1278. PMID: 34919685. PMCID: PMC9159666.
+              doi:10.1093/gerona/glab377
+            </div>
+<div class="ref-note">Evaluates Bynum-standard ADRD identification (qualifying dementia diagnosis codes in Medicare Parts A/B FFS claims; Part D medication claims are <strong>not</strong> included) against rigorous clinical assessments using predominantly ICD-10-era claims. With McCarthy et al. 2022, constitutes the primary validation basis for Bynum-standard outcome ascertainment in this study.</div>
+</div>
+<div class="ref-entry" id="ref-4">
+<div class="ref-cit">
+<span class="ref-num">4</span><strong>McCarthy EP, Chang CH, Tilton N, Kabeto MU, Langa KM, Bynum JPW.</strong>
+              Validation of Claims Algorithms to Identify Alzheimer's Disease and Related Dementias.
+              <em>J Gerontol A Biol Sci Med Sci.</em> 2022;77(6):1261–1271. PMID: 34919686. PMCID: PMC9159657.
+              doi:10.1093/gerona/glab373
+            </div>
+<div class="ref-note">Companion validation paper; together with Grodstein et al. 2022 above, defines the claims algorithm applied by Vivanti et al. 2025 and proposed for this study.</div>
+</div>
+<div class="ref-entry" id="ref-5">
+<div class="ref-cit">
+<span class="ref-num">5</span><strong>Desai RJ, Varma VR, Mahesri M, Lee SB, Freedman A, Gerhard T, Segal J, Vine S, Ritchey MBE, Horton DB, Thambisetty M.</strong>
+              Population-Based Validation Results From the Drug Repurposing for Effective Alzheimer's Medicines (DREAM) Study.
+              <em>Clinical Pharmacology &amp; Therapeutics.</em> 2025;117(4):1039–1050
+              doi:10.1002/cpt.3583
+            </div>
+<div class="ref-note">A related dementia ascertainment approach: ICD-10 diagnosis codes in 1 inpatient <em>or</em> 2 outpatient claims, washout = full baseline period, no Part D drug component. Used in Medicare + CPRD.</div>
+</div>
+</div>
+</div>
+<div class="ref-cat">
+<div class="ref-cat-hd">ASD–Dementia Epidemiology</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-6">
+<div class="ref-cit">
+<span class="ref-num">6</span><strong>Vivanti G, Tao S, Lyall K, Robins DL, Shea LL.</strong>
+              The prevalence and incidence of early-onset dementia among adults with Autism Spectrum Disorder.
+              <em>Autism Research.</em> 2021;14(10):2189–2199.
+              doi:10.1002/aur.2590
+            </div>
+<div class="ref-note">Medicaid Analytic eXtract 2008–2012 (n = 12,648 ASD adults). Adjusted HR for incident dementia vs. general Medicaid population: ASD without ID 1.96 (95% CI 1.69–2.28); combined ASD 2.62 (95% CI 2.40–2.85). Mean age at dementia diagnosis ~49 years. Source of the widely cited ~2.6× hazard ratio estimate. Primary precedent for an ASD–dementia risk association.</div>
+</div>
+<div class="ref-entry" id="ref-7">
+<div class="ref-cit">
+<span class="ref-num">7</span><strong>Chang Z, Yao H, Sun S, et al.</strong>
+              Association between autism and dementia across generations: evidence from a family study of the Swedish population.
+              <em>Molecular Psychiatry.</em> 2025. PMC12436158.
+              doi:10.1038/s41380-025-03045-6
+            </div>
+<div class="ref-note">Swedish national registry data. Population-based family study documenting the autism–dementia association across generations. Provides international validity context for the US Medicare findings.</div>
+</div>
+</div>
+</div>
+<div class="ref-cat">
+<div class="ref-cat-hd">US Medicare Enrollment</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-8">
+<div class="ref-cit">
+<span class="ref-num">8</span><strong>Centers for Medicare &amp; Medicaid Services (CMS).</strong>
+              Medicare Beneficiaries at a Glance, Data Year 2021.
+              CMS; 2021.
+            </div>
+<div class="ref-note">63.9M total Medicare beneficiaries; ~57% in FFS (~36.4M); ~13% under age 65 (~8.3M disability-enrolled). Basis for comparison group pool size estimates used in this document.</div>
+</div>
+<div class="ref-entry" id="ref-9">
+<div class="ref-cit">
+<span class="ref-num">9</span><strong>Nikahd M, Hyer M, Wolf B, et al.</strong>
+              Risk of Dementia and Related Neurocognitive Disorders Among Autistic and Non-Autistic Older Adults.
+              <em>Age Ageing.</em> 2026;55(2):afag015.
+              doi:10.1093/ageing/afag015
+            </div>
+<div class="ref-note">Medicare FFS 2013–2021; 9,201 autistic adults aged 65+ matched 1:2 to 18,356 non-autistic controls. Adjusted subhazard ratio for neurocognitive disorders: 1.20 overall; 1.46 (95% CI 1.36–1.57) for ASD with intellectual disability. Demonstrates that a matched Medicare age-enrolled comparison yields valid dementia risk estimates for older autistic adults and provides published precedent for the age-65+ non-ASD comparator design.</div>
+</div>
+</div>
+</div>
+<div class="ref-cat">
+<div class="ref-cat-hd">Dementia Risk by Age</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-10">
+<div class="ref-cit">
+<span class="ref-num">10</span><strong>Jorm AF, Jolley D.</strong> The incidence of dementia: a meta-analysis. <em>Neurology.</em> 1998;51(3):728–733. doi:10.1212/wnl.51.3.728
+</div>
+<div class="ref-note">Pooled age-specific incidence from 23 studies; incidence rose steeply with age through 90. Supports the shape of the illustrative risk curve only. It covers older adults in the general population and is not specific to autistic adults.</div>
+</div>
+<div class="ref-entry" id="ref-11">
+<div class="ref-cit">
+<span class="ref-num">11</span><strong>Hendriks S, Peetoom K, Bakker C, et al.</strong> Global Prevalence of Young-Onset Dementia: A Systematic Review and Meta-analysis. <em>JAMA Neurol.</em> 2021;78(9):1080–1090. PMID: 34279544. doi:10.1001/jamaneurol.2021.2161
+</div>
+<div class="ref-note">Age-standardized prevalence of 119.0 per 100,000 at ages 30 to 64, rising across 5-year age bands. General-population context for dementia before age 65.</div>
+</div>
+</div>
+</div>
+<div class="ref-cat">
+<div class="ref-cat-hd">US Coverage Programs and Data Sources</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-12">
+<div class="ref-cit">
+<span class="ref-num">12</span><strong>Mohamed M, Burns A, Cubanski J.</strong> The Connection Between Social Security Disability Benefits and Health Coverage Through Medicaid and Medicare. KFF; October 24, 2024. <a href="https://www.kff.org/medicare/issue-brief/the-connection-between-social-security-disability-benefits-and-health-coverage-through-medicaid-and-medicare/" target="_blank" rel="noopener">https://www.kff.org/medicare/issue-brief/the-connection-between-social-security-disability-benefits-and-health-coverage-through-medicaid-and-medicare/</a>
+</div>
+<div class="ref-note">Source for the program rules behind the coverage pathways: Medicaid through SSI, Medicare after 24 months of SSDI, and counts of people under 65 with disability-based Medicare (8.3 million in 2021).</div>
+</div>
+<div class="ref-entry" id="ref-13">
+<div class="ref-cit">
+<span class="ref-num">13</span><strong>Roux AM, et al.</strong> National Autism Indicators Report: Introduction to Medicaid and Autism. A.J. Drexel Autism Institute, Drexel University; March 2023.
+</div>
+<div class="ref-note">Describes how autistic people use Medicaid across the lifespan and notes that many autistic adults are unemployed or in jobs without health benefits. Supports Medicaid as a complementary source for autistic adults.</div>
+</div>
+<div class="ref-entry" id="ref-14">
+<div class="ref-cit">
+<span class="ref-num">14</span><strong>Merative.</strong> Merative MarketScan Research Databases: data assets for government, non-profit, and academic research. Solution brief. <a href="https://merative.com/content/dam/merative/documents/brief/marketscan-data-academics-governments.pdf" target="_blank" rel="noopener">https://merative.com/content/dam/merative/documents/brief/marketscan-data-academics-governments.pdf</a>
+</div>
+<div class="ref-note">Vendor description of the MarketScan Commercial and Multi-State Medicaid databases. Source for what MarketScan covers; not an independent evaluation.</div>
+</div>
+<div class="ref-entry" id="ref-15">
+<div class="ref-cit">
+<span class="ref-num">15</span><strong>Mathematica, for the Centers for Medicare &amp; Medicaid Services.</strong> The Volume of Encounter Claim Records from Comprehensive Managed Care Organizations in 2017. T-MSIS Analytic Files Data Quality Brief #5162; October 2019. <a href="https://medicaid.gov/medicaid/data-and-systems/downloads/macbis/sud-databook-brief-5162.pdf" target="_blank" rel="noopener">https://medicaid.gov/medicaid/data-and-systems/downloads/macbis/sud-databook-brief-5162.pdf</a>
+</div>
+<div class="ref-note">Shows that completeness of Medicaid managed care encounter data differs by state. CMS reports state-level data quality for each topic in its DQ Atlas tool.</div>
+</div>
+<div class="ref-entry" id="ref-16">
+<div class="ref-cit">
+<span class="ref-num">16</span><strong>KFF.</strong> Medicaid Home Care (HCBS) in 2026. <a href="https://kff.org/medicaid/medicaid-home-care-hcbs-in-2026/" target="_blank" rel="noopener">https://kff.org/medicaid/medicaid-home-care-hcbs-in-2026/</a>
+</div>
+<div class="ref-note">Most states allow people with incomes up to 300% of the SSI limit to qualify for Medicaid home care. Supports the point that HCBS eligibility extends above the standard SSI income level.</div>
+</div>
+<div class="ref-entry" id="ref-17">
+<div class="ref-cit">
+<span class="ref-num">17</span><strong>Burns A, Peña MT, Mohamed M, Freed M, Watts MO.</strong> What Are the Primary Medicaid Eligibility Pathways for Dual-Eligible Individuals? KFF; October 22, 2024. <a href="https://www.kff.org/medicaid/issue-brief/what-are-the-primary-medicaid-eligibility-pathways-for-dual-eligible-individuals" target="_blank" rel="noopener">https://www.kff.org/medicaid/issue-brief/what-are-the-primary-medicaid-eligibility-pathways-for-dual-eligible-individuals</a>
+</div>
+<div class="ref-note">13.1 million people had both Medicare and Medicaid in 2021; pathways and state options differ. This count covers all Medicare, not fee-for-service only.</div>
+</div>
+<div class="ref-entry" id="ref-18">
+<div class="ref-cit">
+<span class="ref-num">18</span><strong>Research Data Assistance Center (ResDAC).</strong> Months of Dual Eligibility (DUAL_ELGBL_MONS). CMS data variable documentation. <a href="https://resdac.org/cms-data/variables/months-dual-eligibility" target="_blank" rel="noopener">https://resdac.org/cms-data/variables/months-dual-eligibility</a>
+</div>
+<div class="ref-note">Defines the Master Beneficiary Summary File variable for the number of months in the year a beneficiary was dually eligible.</div>
+</div>
+</div>
+</div>
+<div class="ref-cat">
+<div class="ref-cat-hd">Related Conditions</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-19">
+<div class="ref-cit">
+<span class="ref-num">19</span><strong>Fortea J, Vilaplana E, Carmona-Iragui M, et al.</strong> Clinical and biomarker changes of Alzheimer's disease in adults with Down syndrome: a cross-sectional study. <em>Lancet.</em> 2020;395(10242):1988–1997. doi:10.1016/S0140-6736(20)30689-9
+</div>
+<div class="ref-note">Documents the very high and early risk of Alzheimer's disease in adults with Down syndrome. Basis for handling Down syndrome separately.</div>
+</div>
+<div class="ref-entry" id="ref-20">
+<div class="ref-cit">
+<span class="ref-num">20</span><strong>Levine SZ, Rotstein A, Kodesh A, Sandin S, Lee BK, Weinstein G, Schnaider Beeri M, Reichenberg A.</strong> Adult Attention-Deficit/Hyperactivity Disorder and the Risk of Dementia. <em>JAMA Netw Open.</em> 2023;6(10):e2338088. PMID: 37847497. doi:10.1001/jamanetworkopen.2023.38088
+</div>
+<div class="ref-note">Cohort of 109,218 adults in an Israeli health organization; adult ADHD was associated with increased dementia risk. Basis for the caution about ADHD as a comparison group.</div>
+</div>
+</div>
+</div>
+<div class="ref-cat">
+<div class="ref-cat-hd">Socioeconomic Measures</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-21">
+<div class="ref-cit">
+<span class="ref-num">21</span><strong>Kind AJH, Buckingham WR.</strong> Making Neighborhood-Disadvantage Metrics Accessible: The Neighborhood Atlas. <em>N Engl J Med.</em> 2018;378(26):2456–2458. PMID: 29949490. doi:10.1056/NEJMp1802313
+</div>
+<div class="ref-note">Source for the Area Deprivation Index.</div>
+</div>
+<div class="ref-entry" id="ref-22">
+<div class="ref-cit">
+<span class="ref-num">22</span><strong>Samuel LJ, et al.</strong> Socioeconomic disparities in six-year incident dementia in a nationally representative cohort of U.S. older adults: an examination of financial resources. <em>BMC Geriatr.</em> 2020;20:156. doi:10.1186/s12877-020-01553-4
+</div>
+<div class="ref-note">In Medicare beneficiaries aged 65 and older, low income and greater financial strain predicted incident dementia. Supports treating socioeconomic status as a confounder.</div>
+</div>
+</div>
+</div>
+<div class="ref-cat">
+<div class="ref-cat-hd">Diagnostic Classification</div>
+<div class="ref-entries">
+<div class="ref-entry" id="ref-23">
+<div class="ref-cit">
+<span class="ref-num">23</span><strong>American Psychiatric Association.</strong> Diagnostic and Statistical Manual of Mental Disorders, 5th ed. (DSM-5). American Psychiatric Publishing; 2013.
+</div>
+<div class="ref-note">Combined the earlier separate diagnoses, including Asperger's disorder, into autism spectrum disorder.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<footer><p>The people in the examples are invented. Coverage pathways and ages are illustrations, not observed data. Published studies are cited for what they reported and are not results of this program.</p><p>James Green, Rutgers University. Discussion draft, December 2026. Nothing here is medical advice. The views are my own and do not represent Rutgers University, any funder or any data provider.</p></footer>
+<script src="assets/guide-data.js"></script>
+<script src="assets/guide-ui.js"></script>
+</div>
+</body>
+</html>
